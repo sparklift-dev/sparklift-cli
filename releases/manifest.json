@@ -251,7 +251,28 @@
           "url": "releases/v0.1.22/tc-v0.1.22-linux-amd64.tar.gz"
         }
       }
+    },
+    "v0.2.0": {
+      "version": "0.2.0",
+      "release_date": "2026-12-20T10:01:52.582770+00:00",
+      "assets": {
+        "darwin-arm64": {
+          "filename": "sparklift-v0.2.0-darwin-arm64.tar.gz",
+          "sha256": "e13f62178b839674abbe1ab5bf589f2dfcfb5b0b55ad6efa7f660c4349aa615d",
+          "url": "releases/v0.2.0/sparklift-v0.2.0-darwin-arm64.tar.gz"
+        },
+        "linux-amd64": {
+          "filename": "sparklift-v0.2.0-linux-amd64.tar.gz",
+          "sha256": "43516ce73b71a2cde0db818e73eba79b87c70da7482b4d5891cca472400779ca",
+          "url": "releases/v0.2.0/sparklift-v0.2.0-linux-amd64.tar.gz"
+        },
+        "linux-arm64": {
+          "filename": "sparklift-v0.2.0-linux-arm64.tar.gz",
+          "sha256": "69e994aed7b28a0f641eba9f72881a887835f4a923283033b312445d07bebd4a",
+          "url": "releases/v0.2.0/sparklift-v0.2.0-linux-arm64.tar.gz"
+        }
+      }
     }
   },
-  "latest": "v0.1.22"
+  "latest": "v0.2.0"
 }

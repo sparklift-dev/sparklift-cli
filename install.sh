@@ -1,14 +1,14 @@
 #!/usr/bin/env bash
-# Source of truth: tech-cofounder/cli/src/tc_cli/install.sh. scripts/build_cli.py bundles
-# it into the tc binary for `tc update` and publishes it to tech-cofounder-cli; edit it
-# only here.
-# tech-cofounder CLI Installer
-# Installs standalone binary release to ~/.local/share/tech-cofounder/ and links ~/.local/bin/tc
+# Source of truth: cli/src/tc_cli/install.sh in the tech-cofounder repository.
+# scripts/build_cli.py bundles it into the sparklift binary for `sparklift update` and
+# publishes it to sparklift-cli; edit it only here.
+# Sparklift CLI Installer
+# Installs standalone binary release to ~/.local/share/sparklift/ and links ~/.local/bin/sparklift
 
 set -euo pipefail
 
-GITHUB_REPO="RuoxiQin/tech-cofounder-cli"
-INSTALL_BASE_DIR="${HOME}/.local/share/tech-cofounder"
+GITHUB_REPO="sparklift-dev/sparklift-cli"
+INSTALL_BASE_DIR="${HOME}/.local/share/sparklift"
 BIN_DIR="${HOME}/.local/bin"
 
 log_info() {
@@ -25,7 +25,7 @@ case "${OS_NAME}" in
     darwin|linux)
         ;;
     *)
-        log_error "tech-cofounder CLI provides standalone releases for macOS and Linux (including WSL2), not ${OS_NAME}."
+        log_error "Sparklift CLI provides standalone releases for macOS and Linux (including WSL2), not ${OS_NAME}."
         exit 1
         ;;
 esac
@@ -75,11 +75,11 @@ fi
 VERSION_TAG="v${VERSION#v}"
 CLEAN_VERSION="${VERSION#v}"
 
-ARCHIVE_NAME="tc-${VERSION_TAG}-${TARGET_PLATFORM}.tar.gz"
+ARCHIVE_NAME="sparklift-${VERSION_TAG}-${TARGET_PLATFORM}.tar.gz"
 DOWNLOAD_URL="https://github.com/${GITHUB_REPO}/releases/download/${VERSION_TAG}/${ARCHIVE_NAME}"
 SHA256SUMS_URL="https://github.com/${GITHUB_REPO}/releases/download/${VERSION_TAG}/SHA256SUMS"
 
-log_info "Installing tech-cofounder CLI ${VERSION_TAG} (${TARGET_PLATFORM})..."
+log_info "Installing Sparklift CLI ${VERSION_TAG} (${TARGET_PLATFORM})..."
 
 # 4. Download release archive and checksums
 log_info "Downloading ${ARCHIVE_NAME}..."
@@ -128,19 +128,19 @@ rm -rf "${TARGET_VERSION_DIR:?}"/*
 log_info "Extracting into ${TARGET_VERSION_DIR}..."
 tar -xzf "${TMP_DIR}/${ARCHIVE_NAME}" -C "${TARGET_VERSION_DIR}"
 
-EXECUTABLE_PATH="${TARGET_VERSION_DIR}/tc/tc"
+EXECUTABLE_PATH="${TARGET_VERSION_DIR}/sparklift/sparklift"
 if [ ! -f "${EXECUTABLE_PATH}" ]; then
     log_error "Extracted executable not found at ${EXECUTABLE_PATH}"
     exit 1
 fi
 chmod +x "${EXECUTABLE_PATH}"
 
-# 7. Atomically create/update ~/.local/bin/tc symlink
+# 7. Atomically create/update ~/.local/bin/sparklift symlink
 mkdir -p "${BIN_DIR}"
-ln -sf "${EXECUTABLE_PATH}" "${BIN_DIR}/tc.tmp"
-mv -f "${BIN_DIR}/tc.tmp" "${BIN_DIR}/tc"
+ln -sf "${EXECUTABLE_PATH}" "${BIN_DIR}/sparklift.tmp"
+mv -f "${BIN_DIR}/sparklift.tmp" "${BIN_DIR}/sparklift"
 
-log_info "Installed tc ${VERSION_TAG} to ${BIN_DIR}/tc"
+log_info "Installed sparklift ${VERSION_TAG} to ${BIN_DIR}/sparklift"
 
 # 8. Check PATH
 case ":${PATH}:" in
@@ -153,4 +153,4 @@ case ":${PATH}:" in
         ;;
 esac
 
-log_info "Installation complete! Run 'tc --help' to get started."
+log_info "Installation complete! Run 'sparklift --help' to get started."
