@@ -56,13 +56,6 @@ provisioning steps; `--hard-fix` rechecks all steps, including completed operati
 until its status is `succeeded` or `failed`. Successful runs populate the app's serving URL. `sparklift apps delete`
 retires cloud resources and removes the source repository; local files are preserved.
 
-CLI v0.2.0 renames the product to Sparklift. The command is `sparklift`, not `tc`;
-it installs into `~/.local/share/sparklift/`, keeps credentials in `.sparklift/`
-(or `~/.config/sparklift/` with `--global`), reads `SPARKLIFT_TOKEN` and
-`SPARKLIFT_API_URL`, and requires the repository manifest to be named `sparklift.json`.
-Earlier `tc` releases cannot update to it: install `sparklift` with the command above,
-run `sparklift login` again, and rename `tech_cofounder_configs.json` to `sparklift.json`.
-
 CLI v0.1.22 adds Linux builds for x86_64 and arm64, so `sparklift` installs on Linux and
 Windows WSL2 with the same command as macOS. Earlier releases are macOS only.
 

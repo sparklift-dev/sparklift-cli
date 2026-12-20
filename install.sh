@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Source of truth: cli/src/tc_cli/install.sh in the tech-cofounder repository.
+# Source of truth: cli/src/sparklift_cli/install.sh in the private sparklift repository.
 # scripts/build_cli.py bundles it into the sparklift binary for `sparklift update` and
 # publishes it to sparklift-cli; edit it only here.
 # Sparklift CLI Installer
