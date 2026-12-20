@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sparklift</title>
+  <meta name="description" content="Build apps by talking to your coding agent. Sparklift gives each app a private repository and a cloud project, and deploys it, with no GitHub or cloud account needed.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --text: #1d1d1f;
+      --muted: #5f6368;
+      --background: #ffffff;
+      --surface: #f4f4f5;
+      --accent: #e8590c;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #f2f2f2;
+        --muted: #a1a1aa;
+        --background: #111113;
+        --surface: #1f1f23;
+        --accent: #ff8a3d;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text);
+      background: var(--background);
+    }
+    main { max-width: 680px; margin: 0 auto; padding: 72px 24px 48px; }
+    h1 { font-size: 40px; line-height: 1.15; margin: 0 0 16px; letter-spacing: -0.02em; }
+    h1 span { color: var(--accent); }
+    h2 { font-size: 20px; margin: 40px 0 8px; }
+    p { margin: 0 0 12px; }
+    .lead { font-size: 20px; color: var(--muted); }
+    pre {
+      background: var(--surface);
+      border-radius: 8px;
+      padding: 14px 16px;
+      overflow-x: auto;
+      font: 15px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    a { color: var(--accent); }
+    footer { margin-top: 56px; font-size: 14px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1><span>Sparklift</span>: build apps by talking to your coding agent</h1>
+    <p class="lead">Your agent writes the app. Sparklift gives it a private repository and its
+      own cloud project, then deploys it. You don't need a GitHub or Google Cloud account.</p>
+
+    <h2>1. Add the skills to your coding agent</h2>
+    <p>Ask your agent: <em>"Install the skills from
+      https://github.com/sparklift-dev/sparklift-skills."</em> It works with Claude Code, Codex
+      and Antigravity.</p>
+
+    <h2>2. Install the CLI</h2>
+    <p>On macOS, Linux or Windows WSL2:</p>
+    <pre>curl -fsSL https://sparklift.dev/install.sh | bash</pre>
+
+    <h2>3. Log in</h2>
+    <p>Sparklift is in early access. Use the token you were given:</p>
+    <pre>sparklift login --token &lt;YOUR_TOKEN&gt;</pre>
+    <p>Then tell your agent what you want to build.</p>
+
+    <footer>
+      <a href="https://github.com/sparklift-dev/sparklift-skills">Skills</a> ·
+      <a href="https://github.com/sparklift-dev/sparklift-cli">CLI releases</a>
+    </footer>
+  </main>
+</body>
+</html>
