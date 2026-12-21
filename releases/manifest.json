@@ -272,7 +272,28 @@
           "url": "releases/v0.2.0/sparklift-v0.2.0-linux-arm64.tar.gz"
         }
       }
+    },
+    "v0.2.1": {
+      "version": "0.2.1",
+      "release_date": "2026-12-21T01:37:59.545905+00:00",
+      "assets": {
+        "darwin-arm64": {
+          "filename": "sparklift-v0.2.1-darwin-arm64.tar.gz",
+          "sha256": "387ffc73f7eac67015358c9430a103e410eec016027dd89b751ba22399196ccd",
+          "url": "releases/v0.2.1/sparklift-v0.2.1-darwin-arm64.tar.gz"
+        },
+        "linux-amd64": {
+          "filename": "sparklift-v0.2.1-linux-amd64.tar.gz",
+          "sha256": "086aaba83a35ec628ada8b202fc2fc537ce5964657a240cf20f6aca7ae7be716",
+          "url": "releases/v0.2.1/sparklift-v0.2.1-linux-amd64.tar.gz"
+        },
+        "linux-arm64": {
+          "filename": "sparklift-v0.2.1-linux-arm64.tar.gz",
+          "sha256": "0e5a1eb3fbd467a1c45943083312db30a60e2ce81f201b890d3a86fb76d88405",
+          "url": "releases/v0.2.1/sparklift-v0.2.1-linux-arm64.tar.gz"
+        }
+      }
     }
   },
-  "latest": "v0.2.0"
+  "latest": "v0.2.1"
 }
