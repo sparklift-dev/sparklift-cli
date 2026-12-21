@@ -142,8 +142,7 @@ exact pushed commit. Optional root `firebase.json` is for Firebase tools, not sp
 .
 ├── .gitignore             # Ignores large binary archives
 ├── .nojekyll              # Serves files as-is on GitHub Pages
-├── CNAME                  # GitHub Pages domain: sparklift.dev
-├── index.html             # Landing page at https://sparklift.dev
+├── index.html             # Old landing page on this repository's GitHub Pages site; sparklift.dev is now the website in the sparklift repo
 ├── install.sh             # Zero-dependency installer script (downloads from GitHub Releases)
 ├── README.md              # Documentation
 └── releases/
